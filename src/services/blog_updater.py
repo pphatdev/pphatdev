@@ -2,7 +2,7 @@ from datetime import datetime
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from config import README_PATH
-from api.blog import BlogAPI
+from api.blog import BlogAPI, BlogAPIError
 
 START_TAG = "<!--START_SECTION:blogs-->"
 END_TAG = "<!--END_SECTION:blogs-->"
@@ -66,7 +66,11 @@ def _build_blogs_section(posts):
 
 def get_recent_blog_posts():
     blog_api = BlogAPI()
-    posts = blog_api.get_recent_posts(limit=5)
+    try:
+        posts = blog_api.get_recent_posts(limit=5)
+    except BlogAPIError as error:
+        print(f"Warning: Failed to fetch recent blog posts: {error}")
+        return []
 
     if not posts:
         return []
