@@ -67,6 +67,7 @@ I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source _
 
 <div>
 <!--START_SECTION:followers-->
+<a href="https://github.com/panhanheb"><img src="https://avatars.githubusercontent.com/u/191474106?s=130&v=4" width="60" height="60" alt="panhanheb" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/thoungprogrammer"><img src="https://avatars.githubusercontent.com/u/254411540?s=130&v=4" width="60" height="60" alt="thoungprogrammer" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/chumongtu-prog"><img src="https://avatars.githubusercontent.com/u/246102816?s=130&v=4" width="60" height="60" alt="chumongtu-prog" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/t99197702-rgb"><img src="https://avatars.githubusercontent.com/u/337396977?s=130&v=4" width="60" height="60" alt="t99197702-rgb" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
@@ -76,7 +77,6 @@ I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source _
 <a href="https://github.com/Chhoranndorn"><img src="https://avatars.githubusercontent.com/u/172014781?s=130&v=4" width="60" height="60" alt="Chhoranndorn" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/RongMarin99"><img src="https://avatars.githubusercontent.com/u/105185714?s=130&v=4" width="60" height="60" alt="RongMarin99" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/ahmadrizal-baihaqi"><img src="https://avatars.githubusercontent.com/u/180535350?s=130&v=4" width="60" height="60" alt="ahmadrizal-baihaqi" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
-<a href="https://github.com/duncuo164"><img src="https://avatars.githubusercontent.com/u/138113676?s=130&v=4" width="60" height="60" alt="duncuo164" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <!--END_SECTION:followers-->
 </div>
 
