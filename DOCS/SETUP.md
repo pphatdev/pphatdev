@@ -67,7 +67,7 @@ Current environment variables:
 
 ```env
 GITHUB_API_URL=https://api.github.com
-GITHUB_USERNAME=
+GH_USERNAME=
 GITHUB_REPO=
 GITHUB_TOKEN=
 STATUS_UPDATE_INTERVAL=60
