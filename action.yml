@@ -10,9 +10,9 @@ inputs:
     description: "WakaTime API token"
     required: true
   github-token:
-    description: "GitHub token used by your script when needed"
+    description: "GitHub token for API requests (defaults to the workflow's built-in GITHUB_TOKEN)"
     required: false
-    default: ""
+    default: ${{ github.token }}
   waka-api:
     description: "WakaTime API base URL"
     required: false
