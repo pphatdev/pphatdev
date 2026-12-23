@@ -1,7 +1,7 @@
 import math
 import requests
 
-from config import GITHUB_USERNAME, GITHUB_API_URL, GITHUB_TOKEN
+from config import GH_USERNAME, GITHUB_API_URL, GITHUB_TOKEN
 
 class GitHubAPIError(Exception):
     pass
@@ -9,7 +9,7 @@ class GitHubAPIError(Exception):
 class GitHubAPI:
     def __init__(self):
         self.base_url = GITHUB_API_URL.rstrip("/")
-        self.username = GITHUB_USERNAME
+        self.username = GH_USERNAME
         self.session = requests.Session()
         self.session.headers.update({"Accept": "application/vnd.github.v3+json"})
         if GITHUB_TOKEN:
@@ -17,7 +17,7 @@ class GitHubAPI:
 
     def get_recent_followers(self, limit: int = 14):
         if not self.username:
-            raise ValueError("GITHUB_USERNAME configuration is missing.")
+            raise ValueError("GH_USERNAME configuration is missing.")
 
         from html.parser import HTMLParser
         
