@@ -16,7 +16,7 @@
 
 <!-- _កម្មករសរសេរកូដ_ 😂 _(Vibe Coder • Vibe Designer)_ -->
 
-I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source _Vibe (Coder/Designer)_ with a huge love for Node.js, Next.js, Nuxt.js, PostgreSQL, REST API and Data Visualization.
+I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source Developer with a huge love for Node.js, Next.js, Nuxt.js, PostgreSQL, REST API and Data Visualization.
 
 - 🌱 I'm currently learning many things, I believe that everyday is a learning opportunity.
 - 🧑‍💻 Passionate about coding and open source projects
