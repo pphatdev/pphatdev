@@ -75,6 +75,7 @@ I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source D
 
 <div>
 <!--START_SECTION:followers-->
+<a href="https://github.com/Seyha121996"><img src="https://avatars.githubusercontent.com/u/67415032?s=130&v=4" width="60" height="60" alt="Seyha121996" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/MrVannet"><img src="https://avatars.githubusercontent.com/u/162244978?s=130&v=4" width="60" height="60" alt="MrVannet" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/Sokkean"><img src="https://avatars.githubusercontent.com/u/91190273?s=130&v=4" width="60" height="60" alt="Sokkean" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/TunSopheak"><img src="https://avatars.githubusercontent.com/u/191307372?s=130&v=4" width="60" height="60" alt="TunSopheak" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
@@ -84,7 +85,6 @@ I am a Senior Front-End Developer at _TURBOTECH CO,.LTD_ also as a Open Source D
 <a href="https://github.com/t99197702-rgb"><img src="https://avatars.githubusercontent.com/u/337396977?s=130&v=4" width="60" height="60" alt="t99197702-rgb" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/Sopheak-HUN"><img src="https://avatars.githubusercontent.com/u/111502203?s=130&v=4" width="60" height="60" alt="Sopheak-HUN" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <a href="https://github.com/vitou18"><img src="https://avatars.githubusercontent.com/u/121754633?s=130&v=4" width="60" height="60" alt="vitou18" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
-<a href="https://github.com/the-d3fender"><img src="https://avatars.githubusercontent.com/u/92269361?s=130&v=4" width="60" height="60" alt="the-d3fender" style="border-radius: 50%; vertical-align: middle; margin: 10px;" /></a>
 <!--END_SECTION:followers-->
 </div>
 
